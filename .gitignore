@@ -1,0 +1,20 @@
+# Entornos virtuales de Python
+venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno (credenciales)
+.env
+
+# Node / React (lo usaremos más adelante)
+node_modules/
+dist/
+build/
+
+# Editor
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db

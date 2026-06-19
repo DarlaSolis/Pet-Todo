@@ -1,0 +1,17 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: tamagotchi-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_pass
+      MYSQL_DATABASE: tamagotchi_db
+      MYSQL_USER: tamagotchi_user
+      MYSQL_PASSWORD: tamagotchi_pass
+    ports:
+      - "3306:3306"
+    volumes:
+      - tamagotchi_mysql_data:/var/lib/mysql
+
+volumes:
+  tamagotchi_mysql_data:
