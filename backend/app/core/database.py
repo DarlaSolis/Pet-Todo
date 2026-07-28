@@ -13,7 +13,7 @@ from sqlalchemy.orm import sessionmaker, declarative_base
 # Formato: mysql+pymysql://usuario:password@host:puerto/nombre_db
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "mysql+pymysql://tamagotchi_user:tamagotchi_pass@localhost:3306/tamagotchi_db",
+    "mysql+pymysql://tamagotchi_user:tamagotchi_pass@localhost:3309/tamagotchi_db",
 )
 
 engine = create_engine(DATABASE_URL, pool_pre_ping=True)

@@ -9,7 +9,7 @@ services:
       MYSQL_USER: tamagotchi_user
       MYSQL_PASSWORD: tamagotchi_pass
     ports:
-      - "3306:3306"
+      - "3309:3306"
     volumes:
       - tamagotchi_mysql_data:/var/lib/mysql
 
